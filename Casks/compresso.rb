@@ -1,15 +1,15 @@
 # AUTO-GENERATED FILE. DO NOT EDIT!
 cask "compresso" do
-  version "4.2.0"
+  version "4.3.0"
 
   on_arm do
     url "https://github.com/codeforreal1/compressO/releases/download/#{version}/CompressO_#{version}_aarch64.dmg"
-    sha256 "eb915c7b71751b21e7b59beb488923eac5418f6a50e2bd7b0738e00d5405057e"
+    sha256 "9c18b9e49ad637fb95cc06ccfc7fa6886dde899a9cd99a4b0d4c5ad71f8e5b34"
   end
 
   on_intel do
     url "https://github.com/codeforreal1/compressO/releases/download/#{version}/CompressO_#{version}_x64.dmg"
-    sha256 "dcd9bcae510e5e46ec44b73676f427011d1975a3c24f68b0ca11f00add3d262b"
+    sha256 "ace0190ecf593aee8a8aa8ee799720f7c459ef6818bd8e63723e70eeae0d032a"
   end
 
   name "CompressO"
